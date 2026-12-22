@@ -1,0 +1,7 @@
+[package]
+name = "shotmeter"
+version = "0.1.0"
+edition = "2021"
+description = "ShotMeter shot detection, peak measurement and file formats. No ESP dependencies, so it tests on a PC."
+
+[dependencies]
