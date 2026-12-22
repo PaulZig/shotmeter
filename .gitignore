@@ -1,0 +1,3 @@
+*.zip
+build/
+test/dsp_test
